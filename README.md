@@ -1,28 +1,56 @@
-<h1>Hello, I'm Kadeem! 👨‍💻
+ 👋 Hello, I'm Kadeem 
 
-<h2> 💻 Cybersecurity Projects/Labs 🔐 </h2>
+<h3 align="center">Cybersecurity | Security Operations | Identity & Access Management</h3>
 
+<p align="center">
+  IT Specialist | M.S. Cybersecurity & Information Assurance
+</p>
 
+<p align="center">
+  Building hands-on cybersecurity projects and developing practical skills in security monitoring, incident investigation, and identity management.
+</p>
 
-<h2> 📚 Certifications </h2>
+---
 
-- [CompTIA Security+](https://www.credly.com/badges/8afe98b6-da8c-4c67-8f7d-241502c4e886/public_url)
+### 🎓 Education
 
+- **M.S. Cybersecurity & Information Assurance** — Western Governors University
+- **B.S. Cybersecurity, Homeland Security & Emergency Preparedness** — University at Albany
 
-- [(ISC)² Certified in Cybersecurity](https://www.credly.com/badges/a1f2ee1a-13e6-44d9-862b-7da45cbdd125/public_url)
+### 🏆 Certifications
 
+<p>
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/CompTIA-CySA%2B-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/CompTIA-PenTest%2B-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-green?style=flat-square" />
+</p>
 
-- [Google Cybersecurity Certificate](https://www.credly.com/badges/1243641d-c184-4996-a102-bd114b86a65d/public_url)
+### 🛠️ Technologies & Tools
 
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
 
+### 🔐 Featured Projects
 
+**Security Operations & Monitoring Lab**
 
+Building a home SOC environment using Wazuh, Windows endpoints, and Sysmon to monitor and investigate security events.
 
+**More hands-on projects coming soon.**
 
-<h2> 🤳 Connect with me:</h2>
+---
 
+### 🤝 Connect With Me
 
-[<img align="left" alt="KadeemReid | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-
-[linkedin]: https://www.linkedin.com/in/kadeem-reid-484514253
+<p>
+  <a href="https://www.linkedin.com/in/kadeem-reid-484514253/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
