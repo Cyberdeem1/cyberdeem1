@@ -2,7 +2,7 @@
 
 **Cybersecurity | Security Operations | Identity & Access Management**
 
-IT professional with 3+ years of enterprise IT experience supporting New York State government environments. I hold a Master's degree in Cybersecurity & Information Assurance and am developing hands-on skills in security monitoring, incident investigation, endpoint security, and IAM.
+IT professional with 4+ years of enterprise IT experience supporting New York State government environments. I hold a Master's degree in Cybersecurity & Information Assurance and am developing hands-on skills in security monitoring, incident investigation, endpoint security, and IAM.
 
 ---
 
