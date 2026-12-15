@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kadeem Reid
+# 👋 Hi, I'm Kadeem 
 
 **Cybersecurity | Security Operations | Identity & Access Management**
 
@@ -41,6 +41,6 @@ Building a home SOC environment using Wazuh and Windows endpoints to monitor and
 
 ---
 
-## 🤝 Connect
+## 🤝 Connect With Me
 
-[LinkedIn – Connect with me](https://www.linkedin.com/in/kadeem-reid-484514253/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kadeem-reid-m-s-484514253/)
